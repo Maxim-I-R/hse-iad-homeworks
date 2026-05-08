@@ -18,7 +18,7 @@
 
 ## Стек
 
-Python · PyTorch · Torchaudio · NumPy · Pandas · Scikit-learn · Matplotlib · Jupyter Notebook
+Python · PyTorch · Torchaudio · NumPy · Pandas · Scikit-learn · Matplotlib 
 
 ## Основной файл
 
